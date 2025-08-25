@@ -1,0 +1,91 @@
+/* body{
+    background-color: rgb(14, 14, 148);
+}
+.headings{
+    color:rgb(185, 120, 41);
+        font-family: 'Bangers', cursive;
+}
+
+
+.snakes{
+    width:400px;
+    height:80px;
+    box-sizing: border-box;
+    border:solid 2px;
+    margin-left:37%;
+    margin-top: 2%;
+    background-color: rgb(226, 142, 97);
+}
+.h3{
+    margin-left:50px;
+}
+.p3{
+    margin-left:20px;
+}
+#change{
+    margin-left:30%;
+} */
+
+body {
+    background: linear-gradient(135deg, #14066d, #09097b, #0e0771); /* dark teal-blue gradient */
+    font-family: Arial, sans-serif;
+    color: #f1f1f1;
+}
+
+.headings {
+    color: #ffcc00; /* golden yellow */
+    font-family: 'Bangers', cursive;
+    font-size: 3.5rem;
+    text-align: center;
+    margin-top: 40px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.snakes {
+    width: 500px;
+    min-height: 20px;
+    box-sizing: border-box;
+    border: solid 2px #16151555;
+    border-radius: 10px;
+    margin: 20px auto;
+    background: linear-gradient(135deg, #ff512f, #4f19d7); /* pink-red gradient */
+    color: #fff;
+    padding: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+.snakes:hover {
+    transform: scale(1.05);
+}
+
+.h3 {
+    margin-left: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.p3 {
+    margin-left: 10px;
+    font-size: 1rem;
+}
+
+#change {
+    
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+       width: 200px;
+    height: 20px;
+} 
+.play{
+    margin-left:45%;
+    background-color: #cd4c32;
+}
+
+#draws{
+    margin-top:25px;
+}
